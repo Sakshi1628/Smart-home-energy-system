@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 archive/
 *.zip
+*.txt
+archive (1)/
